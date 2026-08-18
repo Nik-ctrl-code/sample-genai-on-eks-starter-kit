@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/nik-ctrl-code-sample-genai-on-eks-starter-kit-badge.png)](https://mseep.ai/app/nik-ctrl-code-sample-genai-on-eks-starter-kit)
+
 # GenAI on EKS Starter Kit
 
 A starter kit for deploying and managing GenAI components and examples on Amazon EKS (Elastic Kubernetes Service). This project provides a collection of tools, configurations, components and examples to help you quickly set up a GenAI project on Kubernetes.
